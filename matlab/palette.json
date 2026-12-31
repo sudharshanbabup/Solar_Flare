@@ -1,0 +1,114 @@
+{
+ "DR-ACI": {
+  "color": [
+   0.0,
+   0.447,
+   0.698
+  ],
+  "marker": "o",
+  "line": "-",
+  "proposed": true,
+  "label": "DR-ACI (ours)"
+ },
+ "SC": {
+  "color": [
+   0.0,
+   0.62,
+   0.451
+  ],
+  "marker": "s",
+  "line": "--",
+  "label": "Split conformal"
+ },
+ "RC": {
+  "color": [
+   0.482,
+   0.196,
+   0.58
+  ],
+  "marker": "d",
+  "line": "-.",
+  "label": "Rolling recal."
+ },
+ "M-ACI": {
+  "color": [
+   0.902,
+   0.624,
+   0.0
+  ],
+  "marker": "^",
+  "line": ":",
+  "label": "Marginal ACI"
+ },
+ "Fixed-TSS": {
+  "color": [
+   0.835,
+   0.369,
+   0.0
+  ],
+  "marker": "v",
+  "line": "--",
+  "label": "Fixed TSS"
+ },
+ "DR-ACI-E": {
+  "color": [
+   0.337,
+   0.706,
+   0.914
+  ],
+  "marker": "p",
+  "line": "-",
+  "proposed": true,
+  "label": "DR-ACI-E"
+ },
+ "DR-ACI rank": {
+  "color": [
+   0.8,
+   0.475,
+   0.655
+  ],
+  "marker": "h",
+  "line": "--",
+  "label": "DR-ACI, rank scale"
+ },
+ "PID": {
+  "color": [
+   0.58,
+   0.4,
+   0.302
+  ],
+  "marker": ">",
+  "line": "-.",
+  "label": "Conformal PID"
+ },
+ "DtACI": {
+  "color": [
+   0.55,
+   0.55,
+   0.0
+  ],
+  "marker": "<",
+  "line": ":",
+  "label": "DtACI"
+ },
+ "Oracle": {
+  "color": [
+   0.35,
+   0.35,
+   0.35
+  ],
+  "marker": "none",
+  "line": ":",
+  "label": "Hindsight oracle"
+ },
+ "Envelope": {
+  "color": [
+   0.35,
+   0.35,
+   0.35
+  ],
+  "marker": "none",
+  "line": ":",
+  "label": "Best fixed, hindsight"
+ }
+}

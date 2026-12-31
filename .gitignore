@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/
+results/probs_*.npz
+results/series_*.npz
+results/train_*.log
+results/tables/
+results/edge/edge_inputs.npz
+matlab/figures/

@@ -1,0 +1,34 @@
+[rolling centre] 400 streams, compiled = reference; min slack Theorem 1 2.05, Theorem 2 6.91, Theorem 3 0.014
+[alarm floor] 2000 streams, 30000 levels, min(tau - floor) = 0.004472 (must be >= 0)
+[pooling] 2000 streams, min(bound - pooled MR) = 0.06379; condition held in 1397, min(bound - MR_X) = 0.08225
+[interval random] blocks=4910412, min(bound - excess) = 3.919 (must be >= 0)
+[interval random lift] blocks=4858789, min(bound - excess) = 3.448 (must be >= 0)
+[interval random weighted] blocks=4997318, min(bound - excess) = 2.67 (must be >= 0)
+[interval random weighted lift] blocks=4970963, min(bound - excess) = 2.012 (must be >= 0)
+[interval adversary] blocks=4881932, min(bound - excess) = 0.1488 (must be >= 0)
+[interval adversary lift] blocks=4968887, min(bound - excess) = 0.4877 (must be >= 0)
+[interval adversary weighted] blocks=4940807, min(bound - excess) = 0.4592 (must be >= 0)
+[interval adversary weighted lift] blocks=4837639, min(bound - excess) = 1.212 (must be >= 0)
+cap = None
+[lift random] lifts=3490, min(bound - FNR_K) = 0.01744 (must be >= 0)
+[lift random weighted] lifts=3872, min(bound - FNR_K) = 0.0318 (must be >= 0)
+[lift adversary] lifts=6537, min(bound - FNR_K) = 0.01832 (must be >= 0)
+[lift adversary weighted] lifts=7876, min(bound - FNR_K) = 0.04441 (must be >= 0)
+[random] min(bound - FNR_K) = 0.01034 (must be >= 0); min(tau - lower barrier) = 0.1085 (must be >= 0)
+[adversary] min(bound - FNR_K) = 5.351e-05 (must be >= 0); min(tau - lower barrier) = 0.000618 (must be >= 0)
+[random weighted] min(bound - FNR_K) = 0.009688 (must be >= 0); min(tau - lower barrier) = 0.04272 (must be >= 0)
+[adversary weighted] min(bound - FNR_K) = 0.001227 (must be >= 0); min(tau - lower barrier) = 0.003068 (must be >= 0)
+cap = 1.0
+[lift random] lifts=3876, min(bound - FNR_K) = 0.03132 (must be >= 0)
+[lift random weighted] lifts=3882, min(bound - FNR_K) = 0.03782 (must be >= 0)
+[lift adversary] lifts=6804, min(bound - FNR_K) = 0.004567 (must be >= 0)
+[lift adversary weighted] lifts=7697, min(bound - FNR_K) = 0.005955 (must be >= 0)
+[random] min(bound - FNR_K) = 0.01092 (must be >= 0); min(tau - lower barrier) = 0.05376 (must be >= 0)
+[adversary] min(bound - FNR_K) = 6.287e-05 (must be >= 0); min(tau - lower barrier) = 0.001353 (must be >= 0)
+[random weighted] min(bound - FNR_K) = 0.01723 (must be >= 0); min(tau - lower barrier) = 0.06507 (must be >= 0)
+[adversary weighted] min(bound - FNR_K) = 0.0003161 (must be >= 0); min(tau - lower barrier) = 0.001151 (must be >= 0)
+[prop1] excess = 0.0050, lower = 0.0040, upper(Thm1) = 0.0345
+[prop1] excess = 0.0250, lower = 0.0220, upper(Thm1) = 0.0525
+[prop1] excess = 0.0900, lower = 0.0895, upper(Thm1) = 0.1200
+[prop1] excess = 0.2700, lower = 0.2695, upper(Thm1) = 0.3000
+all theory checks passed
